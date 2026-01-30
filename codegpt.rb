@@ -1,7 +1,7 @@
 class Codegpt < Formula
   desc "A CLI written in Go language that writes git commit messages for you using ChatGPT AI (gpt-3.5-turbo model) and automatically installs a git prepare-commit-msg hook."
   homepage "https://github.com/appleboy/CodeGPT"
-  version "1.1.1"
+  version "1.4.0"
 
   os = OS.mac? ? "darwin" : "linux"
   arch = case Hardware::CPU.arch
@@ -18,10 +18,10 @@ class Codegpt < Formula
   depends_on "xz"
 
   @@sha256 = case "#{os}-#{arch}"
-    when "linux-amd64" then "9f128641a1ea97e4b8cf0809136fdcac7900fbed9661beb4eac0a132db0ca242"
-    when "linux-arm64" then "2150e0632091bb641c221136b2bbc5d4683051894552bbb2ae3efe35eb6f3bb1"
-    when "darwin-amd64" then "6367e9461efaa77950f55c9e4fa9809be0d1cfc05be09dce436c6d2dec567dcf"
-    when "darwin-arm64" then "d2c34522ce1ca058be98c16b8c346f0feb31c25ba0d232c1acbd1eae0e283829"
+    when "linux-amd64" then "a05c009120119ebbafd94acccbe34a321c4ccf0b26842a07035a87df4d9cef60"
+    when "linux-arm64" then "62500ab96172be51fd89baf957c8c752916cf2d578acb69d2ec7ab6fb8a3614f"
+    when "darwin-amd64" then "f0ab62b7553766336612c574687f542a941e295fa677b5cb256b7a8b582d3f06"
+    when "darwin-arm64" then "6744729bff50c93069e19a07bd5ebe5e15ba0cde4b3e86fa82c7af7a05df65b1"
     else
       raise "CodeGPT: Unsupported system #{os}-#{arch}"
     end
